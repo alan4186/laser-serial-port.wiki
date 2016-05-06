@@ -1,5 +1,7 @@
-hardware / circuit
+## Analog to Digital Opamp Circuit
 
-part of receiver code
+## Receiver Code
+We both worked together to create the receiver program used to read the state of the CDS cell. 
 
-part of protocol
+## Protocol
+We both worked together to create the protocol used by the transmitter and receiver.
