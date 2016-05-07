@@ -1,9 +1,16 @@
-describe software
+## The software
+This project does not use any sample or base code on the transmitter or receiver side.  All of the Arduino code here is code we wrote.  
 
-custom protocol
+## The Protocol
+The protocol for our serial port was based of the custom protocol we defined in our IR Remote project.  
 
-new ADC circuit
+## The Circuit
 
-one wire communication
+## Other Advantages
+Our design has a few advantages over other interfaces such as SPI or I2C.
 
-one way communication.
+### One Wire Communication
+This project only requires one input for the receiver and one output for the transmitter, saving GPIO pins for other sensors or communication.
+
+### One Way Communication
+This system guarantees that only one way communication is possible.  This system is perfect if you want to isolate the transmitter PC from the receiver PC, for example if your transmitter is functioning as a certificate authority, this system can be used to download keys to client PCs without worrying about connecting your CA to a larger network.
