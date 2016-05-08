@@ -40,4 +40,25 @@ parsedMsg[i] = parsedMsg[i] | (msg[(8*i) + j] << (7-j));
 ```
 
 ### Detecting Handshakes
-The `endHandshake()` function listens for a series of low signals, indicating the laser is on, with a counter.  Once the counter gets high enough, the function listens for a high signal indicating the laser is off and that data is about to be sent.  By using a counter in this way, the length of the handshake is easy to change and can be long enough for us to line up the laser at the start of a transmission and still trigger the handshake.
+The `endHandshake()` function listens for a series of low signals, indicating the laser is on, with a counter.  Once the counter gets high enough, the function listens for a high signal indicating the laser is off and that data is about to be sent.  If the function detects that the laser is off before the counter reaches a threshold, the counter is reset,  preventing data or a misaligned laser from triggering a handshake.  By using a counter in this way, the length of the handshake is easy to change and can be long enough for us to line up the laser at the start of a transmission and still trigger the handshake.
+
+```c
+inline boolean endHandshake(int d) {
+  if(hsCount < hsThresh){
+    if(d == HIGH) { // if laser off
+      hsCount = 0;
+    } else { // if laser on
+      hsCount = hsCount + 1;
+    }
+  } else {
+    if(d == HIGH) { // if laser off
+      Serial.println("HANDSHAKE DETECTED!");
+      hsCount = 0;
+      return true;
+    } else { // if laser on
+      return false;
+    }
+    
+  }
+}
+```
