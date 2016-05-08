@@ -1,7 +1,7 @@
 There are two different pieces of software for this project. The first piece should be uploaded to the transmitter Arduino, it accepts messages from the serial monitor and sends them to the receiver through the laser.  The second piece should be uploaded to the receiver and parses the data read from digital pin 2 on the Arduino and sends it to the serial monitor on the receiver PC.  Both parts of the software are described in detail below.
 
 ## Transmitter Software
-The transmitter program waits until the serial monitor sends a message.  The transmitter parses the message from a 64 byte character array (the variable `inStr`) into a 512 byte binary character array (the variable `msg`) where each character is either `'\0'` or ''\1'`.  The program uses a nested for loop and a bitshifting statement:
+The transmitter program waits until the serial monitor sends a message.  The transmitter parses the message from a 64 byte character array (the variable `inStr`) into a 512 byte binary character array (the variable `msg`) where each character is either `'\0'` or `'\1'`.  The program uses a nested for loop and a bitshifting statement:
 
 ```c
 for(int i = 0; i < 64; i++){
