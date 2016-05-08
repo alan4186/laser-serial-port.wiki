@@ -8,11 +8,13 @@ The transmitter circuit is trivial.  Simply connect a laser diode to pins 13 and
 
 
 ### Receiver Circuit
-The transmitter circuit is more complicated and requires a breadboard as well as positive and negative 5v power supplies.  For our power supplies we used a NI Elvis board with a Variable Power Supply.  The receiver circuit schematic is shown below.  The voltage sources on the right that are not connected to other nets are used to simulate noise and can be ignored when building the real circuit.
+The receiver circuit is more complicated and requires a breadboard as well as positive and negative 5v power supplies.  For our power supplies we used a NI Elvis board with a Variable Power Supply.  The receiver circuit schematic is shown below.  The voltage sources on the right that are not connected to other nets are used to simulate noise and can be ignored when building the real circuit.
+
+<img src=https://github.com/alan4186/laser-serial-port/blob/master/wiki_images/schematic.png width="1427" height="584" />
+
+Once the circuit is constructed and the Positive and negative power supplies are connected, you can connect the Arduino to a PC with a USB cable so it may send the received message to the Serial Monitor of the receiving PC.  A picture of the completed receiver circuit is shown below:
 
 <img src=https://github.com/alan4186/laser-serial-port/blob/master/wiki_images/reciever-top-rotated.jpg width="512" height="384" />
-
-Once the circuit is constructed and the Positive and negative power supplies are connected, you can connect the Arduino to a PC with a USB cable so it may send the received message to the Serial Monitor of the receiving PC.
 
 ## Aim Laser
 This part is simple: point the laser at the target CDS cell.  The receiver will not work if you shine the laser on the reference CDS cell.  Because the CDS cell is small, we taped down the receiver so it could not move.  The transmitter needed to be proper up so it could not be taped down.  Doing the demo the transmitter is moved when we bump the table and the laser is off target.  if the laser is not directly on the CDS cell the receiver will not work.
