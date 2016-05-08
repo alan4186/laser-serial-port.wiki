@@ -16,4 +16,4 @@ Below is a table of contents for pages that describe the rest of the project in 
 5. [Added Value](https://github.com/alan4186/laser-serial-port/wiki/Added-Value)  
 6. [Alan's Contributions](https://github.com/alan4186/laser-serial-port/wiki/Alan's-Contributions)  
 7. [Braden's Contributions](https://github.com/alan4186/laser-serial-port/wiki/Braden's-Contributions)  
-8. [Refrences](https://github.com/alan4186/laser-serial-port/wiki/References)
+8. [References](https://github.com/alan4186/laser-serial-port/wiki/References)
