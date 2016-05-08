@@ -62,3 +62,4 @@ inline boolean endHandshake(int d) {
   }
 }
 ```
+The function is inline because the it must execute quickly enough for the Arduino to see the signal during the next 10ms interval, although the Arduino is fast enough that this probably doesn't matter.
