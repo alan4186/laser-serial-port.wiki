@@ -1,6 +1,7 @@
+## The Laser Serial Port
 This project creates a one way serial port between two PCs using 2 Arduinos and a laser.  Our design can transmit 100 bits/ second. The bitrate is limited by the switching rate of the CDS cells we use to detect the laser.  When the laser is properly aimed our system appears very reliable.  
 
-RECIEVER IMAGE
+<img src=https://github.com/alan4186/laser-serial-port/blob/master/wiki_images/reciever-top-w-arduino.jpg  />
 
 Below is a table of contents for pages that describe the rest of the project in more detail:
 
