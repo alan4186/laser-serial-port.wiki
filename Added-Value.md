@@ -2,10 +2,10 @@
 This project does not use any sample or base code on the transmitter or receiver side.  All of the Arduino code here is code we wrote.  
 
 ## The Protocol
-The protocol for our serial port was based of the custom protocol we defined in our IR Remote project.  We designed this protocol based on some background research about other 
+The protocol for our serial port was based of the custom protocol we defined in our IR Remote project.  We designed this protocol based on some background research about other protocols used to send data with light.
 
 ## The Circuit
-The receiver circuit in this project was designed using only my ECE 304 notes.  Using prior knowledge from ECE 304 about the different types of opamp circuits (differentiator, inverter, summing and comparator) I designed the receiver circuit which combines several different types of opamp circuits in a new way.
+The receiver circuit in this project was designed using only my ECE 304 notes.  Using prior knowledge from ECE 304 about the different types of opamp circuits (differentiator, inverter, summing and comparator) I designed the receiver circuit to combines several different types of opamp circuits in a new way.
 
 ## Other Advantages
 Our design has a few advantages over other interfaces such as SPI or I2C.
