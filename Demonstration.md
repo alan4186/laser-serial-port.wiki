@@ -10,4 +10,4 @@ and receiver Serial monitor outputs:
 ![Receiver Monitor](http://s32.postimg.org/yc0y7esp0/020.jpg)
    Receiver Monitor
 ***
-Looking at the Transmitter input(top) we can see that two of the input strings did not make it through to the receiver(bottom).  The last input string sent, "SHARK", was sent after we were done recording the demo. It did not make it through because the path between the laser and the photocell was obstructed. The second input "The quick brown fox jumped over the laxy brown dog." did not make it through because the laser had moved slightly off of the photocell. Around the 
+Looking at the Transmitter input(top) we can see that two of the input strings did not make it through to the receiver(bottom).  The last input string sent, "SHARK", was sent after we were done recording the demo. It did not make it through because the path between the laser and the photocell was obstructed. The second input "The quiick brown fox jumped over the laxy brown dog." did not make it through because the laser had moved slightly off of the photocell. Around the 
