@@ -1,7 +1,4 @@
 # [VIDEO](https://www.youtube.com/watch?v=XadZL2ikV-g&feature=youtu.be)
-The video demonstration is organized as follows:
-
-
 During the video you can see that one of the sent messages did not go through. 
 This was due to the fact that the laser had moved off of the target photocell slightly
 and the handshake signal was not detected. Here are images showing the transmitter 
