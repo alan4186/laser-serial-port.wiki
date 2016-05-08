@@ -11,7 +11,8 @@ The receiver circuit uses two CDS cells.  One cell detects the laser and the oth
 The receiver circuit was designed and simulated in LTSpice before any components were bought.  The simulations included random noise representing shifts in ambient light levels.  The noise is higher frequency than shifts in ambient light, while this is less accurate it was more convenient to simulate. The results of the simulation can be seen in the plot below.
 
 
-SIMULATION PICTURE
+<img src=https://github.com/alan4186/laser-serial-port/blob/master/wiki_images/laser_recevier_sim.png width="1020" height="1320" />
+
 
 
 Each line in the plot represents a voltage of a signal.  The signals in the plot correspond to signals labeled in the schematic.  These voltages are summarized in the table below:
@@ -25,4 +26,4 @@ Each line in the plot represents a voltage of a signal.  The signals in the plot
 
 The schematic below shows the entire receiver circuit with some arbitrary behavioral voltage sources to generate nose.
 
-SCHEMATIC
+<img src=https://github.com/alan4186/laser-serial-port/blob/master/wiki_images/schematic.png width="1292" height="584" />
