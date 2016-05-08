@@ -10,5 +10,6 @@ and the handshake signal was not detected. Here are images showing the transmitt
 and receiver Serial monitor outputs.
 ![Transmitter monitor](http://s32.postimg.org/osr9dy56s/019.jpg)
    Transmitter Monitor
-![Receiver Monitor](http://s32.postimg.org/z1jqjrt8h/020.jpg?noCache=1462670134)
+***
+![Receiver Monitor](http://s32.postimg.org/yc0y7esp0/020.jpg)
    Receiver Monitor
