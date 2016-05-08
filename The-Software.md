@@ -3,6 +3,8 @@ There are two different pieces of software for this project. The first piece sho
 ## Transmitter Software
 
 ## Receiver Software
+
+### The Main Loop
 The receiver software works by reading the state of the digital input at the top of every loop.  
 ```c
 d = char(digitalRead(inp));
@@ -30,3 +32,12 @@ Finally, the loop is delayed for 10ms so the Arduino does not outpace the the 10
 ```c
 delay(10);
 ```
+
+### Printing the Message
+The `printMsg()` function bit shifts the 512 binary characters (the variable `msg`) into 64 one byte characters (the variable `parsedMsg`) with a nested for loop and the following statement:  
+```c
+parsedMsg[i] = parsedMsg[i] | (msg[(8*i) + j] << (7-j));
+```
+
+### Detecting Handshakes
+The `endHandshake()` function listens for a series of low signals, indicating the laser is on, with a counter.  Once the counter gets high enough, the function listens for a high signal indicating the laser is off and that data is about to be sent.  By using a counter in this way, the length of the handshake is easy to change and can be long enough for us to line up the laser at the start of a transmission and still trigger the handshake.
