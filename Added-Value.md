@@ -1,3 +1,5 @@
+This project successfully implements a way for two PCs to communicate over a distance.  Our project is capable of sending 100 bits/second in 512 bit packets.  We tested the laser transmission at a distance of 24 inches. The system should work over greater distances if the laser can be properly aimed.
+
 ## The software
 This project does not use any sample or base code on the transmitter or receiver side.  All of the Arduino code here is code we wrote.  
 
