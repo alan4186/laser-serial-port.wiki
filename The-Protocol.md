@@ -1,1 +1,8 @@
-protocol
+##Protocol
+When we were designing our protocol, we wanted to keep it as simple as possible while still maintaining functionality.  We basically had two main options, a one laser system, or a two laser system.  Using a two laser system would mean that we would not have to worry about the timing between the transmitter and receiver circuits.  We would use one laser as the "clock" and the other for data transfer.  We would set the data transfer laser to its specified value based on the next bit in the message sequence. Once the data laser was set high or low, we would set the clock laser high to let the receiver arduino know that the value of the data laser was the next bit in the sequence. The clock laser would be then set low again, and the data laser would be set to the next bit in the sequence. Using a two-laser protocol would mean larger and more expensive transmitter and receiver circuits, but it would also mean a possibly more reliable data transfer. A two laser system would also mean that we would have to ensure that both lasers are aligned with their perspective photocells, adding another degree of difficulty.
+***
+The other approach to handling the transfer protocol was a single laser protocol. This approach would mean smaller circuits, as well as added simplicity in aligning the laser.  The downside to this approach would be solving timing problems between the two arduinos. We would need some way to make sure that the receiver arduino was receiving data at the same rate that the transmitter arduino was sending it. Despite this challenge, we decided to go with the single laser system because we felt as though we could get the same functionality as a two laser system.
+***
+
+
+  
