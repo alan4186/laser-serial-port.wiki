@@ -8,4 +8,4 @@ During the video you can see that one of the sent messages did not go through.
 This was due to the fact that the laser had moved off of the target diode slightly
 and the handshake signal was not detected. Here are images showing the transmitter 
 and receiver Serial monitor outputs.
-![Transmitter monitor](http://s32.postimg.org/ydaw0tuip/019.jpg?noCache=1462670134)
+![Receiver monitor](http://s32.postimg.org/osr9dy56s/019.jpg)
