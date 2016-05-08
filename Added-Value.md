@@ -15,3 +15,8 @@ This project only requires one input for the receiver and one output for the tra
 
 ### One Way Communication
 This system guarantees that only one way communication is possible.  This system is perfect if you want to isolate the transmitter PC from the receiver PC, for example if your transmitter is functioning as a certificate authority, this system can be used to download keys to client PCs without worrying about connecting your CA to a larger network.
+
+
+## Relevant Sources
+Singh, G. (2013, September 8). NEC Protocol IR (Infrared) Remote Control With a Microcontroller. Retrieved April 21, 2016, from http://www.circuitvalley.com/2013/09/nec-protocol-ir-infrared-remote-control.html  
+    A site we found helpful when defining our protocol.
