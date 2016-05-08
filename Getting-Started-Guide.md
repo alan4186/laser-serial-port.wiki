@@ -4,12 +4,13 @@ To use the laser serial port you must first build the appropriate circuits.  The
 ### Transmitter circuit
 The transmitter circuit is trivial.  Simply connect a laser diode to pins 13 and GND on the arduino as shown in the picture below.  Make sure the Transmitter arduino is connected to a PC so a message can be sent with the Serial Monitor.
 
-TRANSMITTER CIRCUIT
+<img src=https://github.com/alan4186/laser-serial-port/blob/master/wiki_images/transmitter.jpg width="512" height="384" />
+
 
 ### Receiver Circuit
 The transmitter circuit is more complicated and requires a breadboard as well as positive and negative 5v power supplies.  For our power supplies we used a NI Elvis board with a Variable Power Supply.  The receiver circuit schematic is shown below.  The voltage sources on the right that are not connected to other nets are used to simulate noise and can be ignored when building the real circuit.
 
-RECIEVER CIRUIT
+<img src=https://github.com/alan4186/laser-serial-port/blob/master/wiki_images/reciever-top-rotated.jpg width="512" height="384" />
 
 Once the circuit is constructed and the Positive and negative power supplies are connected, you can connect the Arduino to a PC with a USB cable so it may send the received message to the Serial Monitor of the receiving PC.
 
