@@ -1,4 +1,4 @@
-transmitter code
+I wrote the transmitter code for the port.
 
 ## Receiver Program
 
